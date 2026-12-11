@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fazkar\u002F[id]","\u002Flisten\u002F[reciter]","\u002Fquran\u002F[surah]","\u002Fquran\u002Fpage\u002F[n]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

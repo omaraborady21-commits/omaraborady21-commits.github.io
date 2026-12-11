@@ -1,0 +1,47 @@
+slug,title,author,death,editor,edition,publisher,place,year,pages,source_library_id,source_url,openiti_uri,check
+matn-aqida-tahawiyya,متن العقيدة الطحاوية,أبو جعفر الطحاوي,321هـ,محمد ناصر الدين الألباني,الأولى,المكتب الإسلامي,بيروت,1398هـ - 1978م,,JK_000126,,0321Tahawi.MatnCaqida.JK000126-ara1,ok
+sharh-aqida-tahawiyya,شرح العقيدة الطحاوية,ابن أبي العز الحنفي,792هـ,جماعة من العلماء، تخريج: ناصر الدين الألباني,الطبعة المصرية الأولى، 1426هـ - 2005م,دار السلام للطباعة والنشر التوزيع والترجمة (عن مطبوعة المكتب الإسلامي),,,,Shamela_0010549,,0792SadrDinIbnAbiCizzAdhraci.SharhCaqidaTahawiyya.Shamela0010549-ara1,ok
+aqida-wasitiyya,العقيدة الواسطية,ابن تيمية,728هـ,محمد بن عبد العزيز بم مانع,الثانية,الرئاسة العامة لإدارات البحوث والإفتاء,الرياض,1412هـ,,JK_000359,,0728IbnTaymiyya.CaqidaWasitiyya.JK000359-ara1,ok
+lumat-ictiqad,لمعة الاعتقاد,ابن قدامة المقدسي,620هـ,بدر بن عبد الله البدر,الأولى,الدار السلفية,الكويت,1406,,JK_000352,,0620IbnQudamaMaqdisi.LumcatIctiqad.JK000352-ara1,ok
+thalathat-usul,ثلاثة الأصول وأدلتها,محمد بن عبد الوهاب,1206هـ,ناصر بن عبد الله الطريم ، سعود بن محمد البشر ، عبد الكريم بن محمد اللاحم,الأولى,مطابع الرياض,الرياض,,,JK_006872,,1206IbnCabdWahhab.ThalathatUsul.JK006872-ara1,ok
+kitab-tawhid,كتاب التوحيد,محمد بن عبد الوهاب,1206هـ,عبد العزيز بن زيد الرومي ، د . محمد بلتاجي ، د . سيد حجاب,الأولى,مطابع الرياض,الرياض,,,JK_006870,,1206IbnCabdWahhab.Tawhid.JK006870-ara1,ok
+arbain-nawawiyya,الأربعون النووية مع زيادات ابن رجب,النووي وابن رجب,676هـ / 795هـ,الشربيني بن فايق الشربيني,,,,,67,147927,http://shamela.ws/index.php/book/147927,0676Nawawi.ArbacunaNawawiyya.Sham19Y0147927-ara2,ok
+sharh-arbain-ibn-daqiq,شرح الأربعين النووية,ابن دقيق العيد,702هـ,,السادسة 1424 هـ - 2003 م,مؤسسة الريان,,,,Shamela_0011244,,0702IbnDaqiqCidQushayri.SharhArbacinaNawawiyya.Shamela0011244-ara1,ok
+riyad-salihin,رياض الصالحين,النووي,676هـ,الدكتور ماهر ياسين الفحل رئيس قسم الحديث - كلية العلوم الإسلامية - جامعة الأنبار (وقد جعل تحقيقه للكتاب مجانا فجزاه الله خيرا),الأولى، 1428 هـ - 2007 م,دار ابن كثير للطباعة والنشر والتوزيع، دمشق - بيروت,,,,Shamela_0002348,,0676Nawawi.RiyadSalihin.Shamela0002348-ara5,ok
+bulugh-maram,بلوغ المرام من أدلة الأحكام,ابن حجر العسقلاني,852هـ,سمير بن أمين الزهري,السابعة، 1424 هـ,دار الفلق - الرياض,,,,Shamela_0009111,,0852IbnHajarCasqalani.BulughMaram.Shamela0009111-ara1,ok
+umdat-ahkam,عمدة الأحكام,عبد الغني المقدسي,600هـ,محمود الأرناؤوط,الثانية، 1408 هـ - 1988 م,دار الثقافة العربية، دمشق - بيروت، مؤسسة قرطبة، مدينة الأندلس,,,,Shamela_0006075,,0600CabdGhaniMaqdisi.CumdatAhkam.Shamela0006075-ara1,ok
+shamail-muhammadiyya,الشمائل المحمدية,الترمذي,279هـ,,-,دار إحياء التراث العربي - بيروت,,,,Shamela_0023647,,0279Tirmidhi.ShamailMuhammadiyya.Shamela0023647-ara1,ok
+bayquniyya,المنظومة البيقونية,عمر البيقوني,1080هـ,,الطبعة الأولى 1420هـ - 1999م,دار المغني للنشر و التوزيع,,,,Shamela_0008567,,1080IbnMuhammadBayquniDimashqi.ManzumaBayquniyya.Shamela0008567-ara1,ok
+nukhbat-fikr,نخبة الفكر في مصطلح أهل الأثر,ابن حجر العسقلاني,852هـ,عصام الصبابطي - عماد السيد,الخامسة، 1418 هـ - 1997 م,دار الحديث - القاهرة,,,,Shamela_0005940,,0852IbnHajarCasqalani.NukhbatFikar.Shamela0005940-ara1,ok
+nuzhat-nazar,نزهة النظر في توضيح نخبة الفكر,ابن حجر العسقلاني,852هـ,,الثالثة، 1421 هـ - 2000 م,مطبعة الصباح، دمشق,,,,Shamela_0001565,,0852IbnHajarCasqalani.NuzhatNazar.Shamela0001565-ara1,ok
+jamic-culum-hikam,جامع العلوم والحكم,ابن رجب الحنبلي,795هـ,شعيب الأرناؤوط - إبراهيم باجس,السابعة، 1422هـ - 2001م,مؤسسة الرسالة - بيروت,,,,Shamela_0004268,,0795IbnRajabHanbali.JamicCulumWaHikam.Shamela0004268-ara1,ok
+tafsir-jalalayn,تفسير الجلالين,المحلي والسيوطي,864هـ / 911هـ,,الأولى,دار الحديث,القاهرة,,,JK_000818,,0911Suyuti.TafsirJalalayn.JK000818-ara1,ok
+ghayat-taqrib,الغاية والتقريب (متن أبي شجاع),أبو شجاع الإصفهاني,593هـ,,,عالم الكتب,,,,Shamela_0011370,,0593IbnHusaynShihabDinIsbahani.GhayaWaTaqrib.Shamela0011370-ara1,ok
+umdat-fiqh,عمدة الفقه,ابن قدامة المقدسي,620هـ,أحمد محمد عزوز,1425هـ - 2004م,المكتبة العصرية,,,,Shamela_0011315,,0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1,ok
+zad-mustaqnic,زاد المستقنع,الحجاوي,968هـ,عبد الرحمن بن علي بن محمد العسكر,,دار الوطن للنشر - الرياض,,,,Shamela_0011230,,0968IbnAhmadAbuNajaHajjawi.ZadMustaqnic.Shamela0011230-ara1,ok
+minhaj-talibin,منهاج الطالبين وعمدة المفتين,النووي,676هـ,عوض قاسم أحمد عوض,الأولى، 1425هـ/2005م,دار الفكر,,,,Shamela_0012096,,0676Nawawi.MinhajTalibin.Shamela0012096-ara1,ok
+rawd-murbic,الروض المربع شرح زاد المستقنع,منصور البهوتي,1051هـ,,,مكتبة الرياض الحديثة,الرياض,1390,,JK_000190,,1051IbnYunusBuhutiHanbali.RawdMurbic.JK000190-ara1,ok
+mukhtasar-akhdari,مختصر الأخضري في العبادات,عبد الرحمن الأخضري,983هـ,,,مكتبة ومطبعة محمد علي صبيح وأولاده، ميدان الأزهر,,,,Shamela_0009548,,0983IbnMuhammadSahgirAkhdari.MukhtasarFiCibadat.Shamela0009548-ara1,ok
+rahbiyya,الرحبية (بغية الباحث عن جمل المواريث),الرحبي,579هـ,,21/ 1/1406هـ,دار المطبوعات الحديثة,,,,Shamela_0011372,,0577IbnMutafannina.BughyatBahith.Shamela0011372-ara1,ok
+ajrumiyya,متن الآجرومية,ابن آجروم,723هـ,,1419هـ-1998م,دار الصميعي,,,,Shamela_0011371,,0723IbnAjrum.Ajrumiyya.Shamela0011371-ara1,ok
+mulhat-icrab,ملحة الإعراب,القاسم الحريري,516هـ,لا يوجد,الأولى,دار السلام,القاهرة/ مصر,1426هـ -2005م,,JK_009281,,0516IbnCaliHariri.MulhatIcrab.JK009281-ara1,ok
+alfiyya-ibn-malik,ألفية ابن مالك (الخلاصة),ابن مالك,672هـ,,,دار التعاون,,,,Shamela_0008522,,0672IbnMalik.Alfiyya.Shamela0008522-ara1,ok
+sharh-ibn-aqil,شرح ابن عقيل على الألفية,ابن عقيل,769هـ,محمد محيي الدين عبد الحميد,,دار الفكر,سوريا,1405هـ 1985م,,JK_001328,,0769IbnCaqilBahaDinMisri.SharhCalaAlfiyya.JK001328-ara1,ok
+matn-qatr-nada,متن قطر الندى وبل الصدى,ابن هشام,761هـ,,الأولى,دار العصيمي للنشر والتوزيع,,,,Shamela_0011376,,0761JamalDinIbnHisham.MatnQatrNada.Shamela0011376-ara1,ok
+sharh-qatr-nada,شرح قطر الندى وبل الصدى,ابن هشام,761هـ,محمد محيى الدين عبد الحميد,الحادية عشرة,,القاهرة,1383,,JK_000007,,0761JamalDinIbnHisham.SharhQatrNada.JK000007-ara1,ok
+matn-shudhur-dhahab,متن شذور الذهب,ابن هشام,761هـ,,الأخيرة,مطبعة مصطفى البابي الحلبي,,,,Shamela_0096770,,0761JamalDinIbnHisham.MatnShudhurDhahab.Shamela0096770-ara1,ok
+lamiyyat-afcal,لامية الأفعال,ابن مالك,672هـ,,,,,,,37033,,0672IbnMalik.NazmLamiyyatAfcal.ShamAY0037033-ara1,ok
+shafiya-ibn-hajib,الشافية في علم التصريف,ابن الحاجب,646هـ,حسن أحمد العثمان,الأولى، 1415هـ 1995م,المكتبة المكية - مكة,,,,Shamela_0022391,,0646IbnCumarIbnHajibKurdi.ShafiyaFiCilmTasrif.Shamela0022391-ara1,ok
+fath-mutacal,فتح المتعال على لامية الأفعال,حمد بن محمد الرائقي الصعيدي,1250هـ,إبراهيم بن سليمان البعيمي,1417هـ - 1418هـ,مجلة الجامعة الإسلامية بالمدينة المنورة,,,,Shamela_0003863,,1250IbnMuhammadRaiqiSacidi.FathMutacal.Shamela0003863-ara1,ok
+cuqud-juman,عقود الجمان في علم المعاني والبيان,السيوطي,911هـ,عبد الحميد ضحا,الأولى، 1433 هـ - 2012 م,دار الإمام مسلم للطباعة والنشر والتوزيع، القاهرة,,,,Shamela_0097803,,0911Suyuti.CuqudJuman.Shamela0097803-ara1,ok
+idah-balagha,الإيضاح في علوم البلاغة,الخطيب القزويني,739هـ,الشيخ بهيج غزاوي,الرابعة,دار إحياء العلوم,بيروت,1419هـ 1998م,,JK_001001,,0739JalalDinQazwini.IdahFiCulumBalagha.JK001001-ara1,ok
+lubb-masun,اللب المصون شرح الجوهر المكنون,الدمَنْهوري,1192هـ,,,,,,,34541,,1190AhmadDamanhuri.LubbMasun.ShamAY0034541-ara1,ok
+adhkar-nawawi,الأذكار,النووي,676هـ,عبد القادر الأرنؤوط رحمه الله,,دار الفكر للطباعة والنشر والتوزيع، بيروت - لبنان,,,,Shamela_0001956,,0676Nawawi.Adhkar.Shamela0001956-ara1,ok
+wabil-sayyib,الوابل الصيب من الكلم الطيب,ابن القيم,751هـ,محمد عبد الرحمن عوض,الأولى,دار الكتاب العربي,بيروت,1405 - 1985,,JK_000069,,0751IbnQayyimJawziyya.WabilSayyib.JK000069-ara1,ok
+alfiyyat-sira,ألفية السيرة النبوية,زين الدين العراقي,806هـ,,الأولى- 1426 هـ,دار المنهاج - بيروت,,,,Shamela_0023660,,0806IbnHusaynZaynDinCiraqi.AlfiyyatSira.Shamela0023660-ara1,ok
+mukhtasar-zad-macad,مختصر زاد المعاد,محمد بن عبد الوهاب (مختصر لابن القيم),1206هـ,,الثانية، 1407هـ - 1987م,دار الريان للتراث - القاهرة,,,208,Shamela_0031457,,1206IbnCabdWahhab.MukhtasarZadMacad.Shamela0031457-ara1,ok
+waraqat,الورقات,إمام الحرمين الجويني,478هـ,د. عبد اللطيف محمد العبد,,,,,,JK_000308,,0478ImamHaramaynJuwayni.Waraqat.JK000308-ara1,ok
+sharh-waraqat,شرح الورقات,جلال الدين المحلي,864هـ,,الأولى، 1420 هـ - 1999 م,جامعة القدس، فلسطين,,,,Shamela_0021547,,0864IbnAhmadJalalDinMahalli.SharhWaraqatFiUsulFiqh.Shamela0021547-ara1,ok
+rawdat-nazir,روضة الناظر وجنة المناظر,ابن قدامة المقدسي,620هـ,د. عبد العزيز عبد الرحمن السعيد,الثانية,جامعة الإمام محمد بن سعود,الرياض,1399,,JK_000156,,0620IbnQudamaMaqdisi.RawdatNazir.JK000156-ara1,ok
+fadl-cilm-salaf,فضل علم السلف على علم الخلف,ابن رجب الحنبلي,795هـ,,الثانية,دار الصميعي,,,,38626,,0795IbnRajabHanbali.FadlCilmSalaf.ShamAY0038626-ara1,ok
+bustan-carifin,بستان العارفين,النووي,676هـ,بسام عبد الوهاب الجابي,الأولى,دار ابن حزم,بيروت/ لبنان,1424 هـ - 2003م,,JK_009329,,0676Nawawi.BustanCarifin.JK009329-ara1,ok

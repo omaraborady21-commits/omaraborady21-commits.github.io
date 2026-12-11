@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="wide" gradientUnits="userSpaceOnUse" cx="512" cy="512" r="500">
+      <stop offset="0.216" stop-color="#F0965F" stop-opacity="0.34"/>
+      <stop offset="0.35" stop-color="#E88A55" stop-opacity="0.19"/>
+      <stop offset="0.55" stop-color="#D97F4E" stop-opacity="0.075"/>
+      <stop offset="0.78" stop-color="#C87448" stop-opacity="0.022"/>
+      <stop offset="1" stop-color="#B86A42" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tight" gradientUnits="userSpaceOnUse" cx="512" cy="512" r="290">
+      <stop offset="0.372" stop-color="#FFC894" stop-opacity="0.44"/>
+      <stop offset="0.52" stop-color="#FFBE84" stop-opacity="0.22"/>
+      <stop offset="0.72" stop-color="#FFB077" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFA46B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="disc" gradientUnits="userSpaceOnUse" cx="512" cy="512" r="108">
+      <stop offset="0" stop-color="#FFFDF7"/>
+      <stop offset="0.58" stop-color="#FFF1D2"/>
+      <stop offset="1" stop-color="#FFCE93"/>
+    </radialGradient>
+  </defs>
+  <circle cx="512" cy="512" r="500" fill="url(#wide)"/>
+  <circle cx="512" cy="512" r="290" fill="url(#tight)"/>
+  <circle cx="512" cy="512" r="108" fill="url(#disc)"/>
+</svg>

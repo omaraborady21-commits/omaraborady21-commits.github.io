@@ -1,0 +1,89 @@
+{
+ "source": "measured on the live app, 2026-12-10, Cairo times from the app",
+ "rows": [
+  {
+   "moment": "fajr",
+   "time": "05:08",
+   "palette": "paper",
+   "theme": "light",
+   "bg": "#F7F4ED",
+   "surface": "#FBF9F4",
+   "ink": "#292B27",
+   "mute": "#64645C",
+   "line": "#E5DED2",
+   "steel": "#756345"
+  },
+  {
+   "moment": "sunrise",
+   "time": "06:40",
+   "palette": "paper",
+   "theme": "light",
+   "bg": "#F7F4EC",
+   "surface": "#FBF9F3",
+   "ink": "#292B27",
+   "mute": "#64645C",
+   "line": "#E5DED2",
+   "steel": "#756345"
+  },
+  {
+   "moment": "dhuhr",
+   "time": "11:49",
+   "palette": "paper",
+   "theme": "light",
+   "bg": "#F8F2E6",
+   "surface": "#FCF7EE",
+   "ink": "#292B27",
+   "mute": "#606159",
+   "line": "#E8DECF",
+   "steel": "#716043"
+  },
+  {
+   "moment": "asr",
+   "time": "14:37",
+   "palette": "paper",
+   "theme": "light",
+   "bg": "#F9F1E1",
+   "surface": "#FDF6EA",
+   "ink": "#292B27",
+   "mute": "#606159",
+   "line": "#EADECC",
+   "steel": "#716043"
+  },
+  {
+   "moment": "maghrib",
+   "time": "16:55",
+   "palette": "night",
+   "theme": "dark",
+   "bg": "#222224",
+   "surface": "#2E2E31",
+   "ink": "#EDE6D6",
+   "mute": "#ABA699",
+   "line": "#3E3E42",
+   "steel": "#C9A96A"
+  },
+  {
+   "moment": "isha",
+   "time": "18:18",
+   "palette": "night",
+   "theme": "dark",
+   "bg": "#222224",
+   "surface": "#2E2E31",
+   "ink": "#EDE6D6",
+   "mute": "#ABA699",
+   "line": "#3E3E42",
+   "steel": "#C9A96A"
+  },
+  {
+   "moment": "night",
+   "time": "23:30",
+   "palette": "night",
+   "theme": "dark",
+   "bg": "#222224",
+   "surface": "#2E2E31",
+   "ink": "#EDE6D6",
+   "mute": "#ABA699",
+   "line": "#3E3E42",
+   "steel": "#C9A96A"
+  }
+ ]
+}
